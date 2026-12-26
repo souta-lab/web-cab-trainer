@@ -19,12 +19,12 @@
 
 ## ✨ 特徴
 
-- 🧩 **4科目すべて生成式** — 四則逆算は算術ASTから、法則性は図形変換プリミティブから、命令表は命令列の実行から、暗号は規則オブジェクトから生成。正解は必ず生成過程から再導出でき、式と答えが乖離しない
-- 🎲 **seed再現100%** — `generateProblem(subject, seed, difficulty)` は記録された (seed, 難易度) から常に同一問題を再生成。間違い復習とseed共有の基盤
-- 📈 **適応難易度と弱点分析** — 成績から難易度を調整し、科目別の弱点とペースを集計
-- ↩️ **間違い再挑戦** — 間違えた問題を個別／まとめて解き直し
-- 💾 **バックエンド不要** — ログイン不要・広告なし。データはlocalStorageのみ（versioned migration付き）
-- ♿ **アクセシビリティ** — キーボードショートカット、LiveRegion読み上げ、light/dark、文字サイズ拡大
+- 🧩 **4科目すべて生成式**: 四則逆算は算術ASTから、法則性は図形変換プリミティブから、命令表は命令列の実行から、暗号は規則オブジェクトから生成。正解は必ず生成過程から再導出でき、式と答えが乖離しない
+- 🎲 **seed再現100%**: `generateProblem(subject, seed, difficulty)` は記録された (seed, 難易度) から常に同一問題を再生成。間違い復習とseed共有の基盤
+- 📈 **適応難易度と弱点分析**: 成績から難易度を調整し、科目別の弱点とペースを集計
+- ↩️ **間違い再挑戦**: 間違えた問題を個別／まとめて解き直し
+- 💾 **バックエンド不要**: ログイン不要・広告なし。データはlocalStorageのみ（versioned migration付き）
+- ♿ **アクセシビリティ**: キーボードショートカット、LiveRegion読み上げ、light/dark、文字サイズ拡大
 
 ## 📚 対応科目
 
@@ -45,10 +45,10 @@ npm install
 npm run dev
 ```
 
-- `npm run build` — TypeScript（strict）+ Vite ビルド
-- `npm test` — Vitest（property-based 含む）
-- `npm run lint` — oxlint
-- `npm run research:stats` — research/dataset 集計
+- `npm run build`: TypeScript（strict）+ Vite ビルド
+- `npm test`: Vitest（property-based 含む）
+- `npm run lint`: oxlint
+- `npm run research:stats`: research/dataset 集計
 
 Firefox最新版・デスクトップPCを第一ターゲット。Chrome専用API不使用。ログイン不要・広告なし・バックエンド不要。データはlocalStorageのみ。
 
@@ -128,11 +128,11 @@ research/
 
 `tests/` は固定seedレンジの property-based 検証（依存追加なし・完全決定的）:
 
-- `domain.test.ts` — 図形変換の純粋性/正規化、算術recipeの逆算、policy分布、不変条件の負例
-- `arithmetic|pattern|commands|cipher.prop.test.ts` — 各生成器の不変条件・決定性・到達可能性・分布
-- `commandPlan.test.ts` — 命令表の取消解決（連鎖含む）・命令数ポリシー聚合
-- `storage.test.ts` — v1→v2 migration（`problem`除去）・スキーマ検証・クランプ
-- `stats.prop.test.ts` — 集計/適応/弱点/ペース
-- `quizHelpers.test.ts` — 難易度解決・模試集計
-- `exportImport.test.ts` — JSON往復・不正入力
-- `integration.test.ts` — 全科目パイプラインの不変条件・seed再現・実生成分布
+- `domain.test.ts`: 図形変換の純粋性/正規化、算術recipeの逆算、policy分布、不変条件の負例
+- `arithmetic|pattern|commands|cipher.prop.test.ts`: 各生成器の不変条件・決定性・到達可能性・分布
+- `commandPlan.test.ts`: 命令表の取消解決（連鎖含む）・命令数ポリシー聚合
+- `storage.test.ts`: v1→v2 migration（`problem`除去）・スキーマ検証・クランプ
+- `stats.prop.test.ts`: 集計/適応/弱点/ペース
+- `quizHelpers.test.ts`: 難易度解決・模試集計
+- `exportImport.test.ts`: JSON往復・不正入力
+- `integration.test.ts`: 全科目パイプラインの不変条件・seed再現・実生成分布
